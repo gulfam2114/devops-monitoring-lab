@@ -1,0 +1,6 @@
+- Runtime: Node.js + Express 5
+- Entry point: app.js
+- Port: process.env.PORT || 3001
+- Health route: missing
+- Metrics route: missing
+- Dockerfile: missing (will add in Stage 2)
