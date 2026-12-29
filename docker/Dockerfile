@@ -2,10 +2,10 @@ FROM node:26-trixie-slim
 
 WORKDIR /usr/src/app
 
-COPY package.json ./
+COPY app/package.json app/yarn.lock* ./
 RUN npm install --omit=dev
 
-COPY . .
+COPY app/ .
 
 ENV NODE_ENV=production
 EXPOSE 3001
